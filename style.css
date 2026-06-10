@@ -87,6 +87,9 @@
       border: 1px solid #dce8ff;
       border-radius: 16px;
       padding: 22px;
+      display: block;
+      text-decoration: none;
+      color: inherit;
     }
 
     .feature h3 {
